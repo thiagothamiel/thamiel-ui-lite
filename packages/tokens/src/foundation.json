@@ -1,0 +1,63 @@
+{
+  "name": "Thamiel UI Lite",
+  "version": "0.1.0",
+  "defaultTheme": "citrus",
+  "modes": {
+    "light": {
+      "brand": "{palette.brand}",
+      "brand-soft": "{palette.soft}",
+      "action": "{palette.action}",
+      "on-action": "#FFFFFF",
+      "accent": "{palette.accent}",
+      "bg": "#FCFDFB",
+      "surface": "#FFFFFF",
+      "surface-alt": "#F4F6F2",
+      "text": "#1B211C",
+      "muted": "#626B64",
+      "border": "#DDE3DC",
+      "success": "#197546",
+      "warning": "#8A5809",
+      "danger": "#B93632",
+      "info": "#2B58AD"
+    },
+    "dark": {
+      "brand": "{palette.brand}",
+      "brand-soft": "#23302A",
+      "action": "{palette.brand}",
+      "on-action": "#15201B",
+      "accent": "{palette.brand}",
+      "bg": "#101612",
+      "surface": "#19211C",
+      "surface-alt": "#222D25",
+      "text": "#F2F6F1",
+      "muted": "#B8C4BA",
+      "border": "#3E4B41",
+      "success": "#91E3B2",
+      "warning": "#F5CA74",
+      "danger": "#FFB3AC",
+      "info": "#A7C8FF"
+    }
+  },
+  "spacing": {
+    "0": 0,
+    "1": 4,
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "5": 20,
+    "6": 24,
+    "8": 32,
+    "10": 40,
+    "12": 48,
+    "16": 64,
+    "20": 80,
+    "24": 96
+  },
+  "radii": {
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "round": 999
+  }
+}

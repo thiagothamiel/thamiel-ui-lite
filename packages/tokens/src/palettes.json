@@ -1,0 +1,92 @@
+[
+  {
+    "id": "citrus",
+    "name": "Citrus",
+    "description": "Leve, natural e cheio de vida.",
+    "brand": "#B7F59B",
+    "action": "#17251B",
+    "soft": "#F3FAEE",
+    "accent": "#6358DE"
+  },
+  {
+    "id": "oceano",
+    "name": "Oceano",
+    "description": "Clareza para ideias que vão longe.",
+    "brand": "#BFDBFE",
+    "action": "#1D4ED8",
+    "soft": "#F3F7FF",
+    "accent": "#1D4ED8"
+  },
+  {
+    "id": "indigo",
+    "name": "Índigo",
+    "description": "Precisão com uma presença marcante.",
+    "brand": "#C7D2FE",
+    "action": "#4338CA",
+    "soft": "#F6F5FF",
+    "accent": "#4338CA"
+  },
+  {
+    "id": "violeta",
+    "name": "Violeta",
+    "description": "Um espaço para novas possibilidades.",
+    "brand": "#DDD6FE",
+    "action": "#6D28D9",
+    "soft": "#FAF6FF",
+    "accent": "#6D28D9"
+  },
+  {
+    "id": "petroleo",
+    "name": "Petróleo",
+    "description": "Equilíbrio para produtos complexos.",
+    "brand": "#99F6E4",
+    "action": "#0F766E",
+    "soft": "#F1FAF7",
+    "accent": "#0F766E"
+  },
+  {
+    "id": "coral",
+    "name": "Coral",
+    "description": "Proximidade em cada interação.",
+    "brand": "#FECDC5",
+    "action": "#B93832",
+    "soft": "#FFF7F5",
+    "accent": "#B93832"
+  },
+  {
+    "id": "ambar",
+    "name": "Âmbar",
+    "description": "Energia com um toque acolhedor.",
+    "brand": "#FDE68A",
+    "action": "#92400E",
+    "soft": "#FFFAEC",
+    "accent": "#92400E"
+  },
+  {
+    "id": "terracota",
+    "name": "Terracota",
+    "description": "Personalidade em tons orgânicos.",
+    "brand": "#EBC7B6",
+    "action": "#8C432D",
+    "soft": "#FBF6F1",
+    "accent": "#8C432D"
+  },
+  {
+    "id": "framboesa",
+    "name": "Framboesa",
+    "description": "Expressiva, próxima e confiante.",
+    "brand": "#FBCFE8",
+    "action": "#BE185D",
+    "soft": "#FFF5FA",
+    "accent": "#BE185D"
+  },
+  {
+    "id": "grafite",
+    "name": "Grafite",
+    "description": "O essencial, com todos os detalhes.",
+    "brand": "#CBD5E1",
+    "action": "#334155",
+    "soft": "#F5F7FA",
+    "accent": "#475569"
+  }
+]

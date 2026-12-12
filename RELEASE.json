@@ -1,0 +1,14 @@
+{
+  "name": "Thamiel UI Lite",
+  "version": "0.1.1",
+  "date": "2026-12-12",
+  "catalog_entries": 144,
+  "component_families": 70,
+  "site_blocks": 25,
+  "platform_patterns": 25,
+  "templates": 24,
+  "palettes": 10,
+  "hosting_identity_omitted": true,
+  "previous_source_commit": "35b1fcb1b5a7f63fd784a257ac23f73688a845cc",
+  "previous_automated_tests_passed": 142
+}

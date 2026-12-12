@@ -1,0 +1,239 @@
+{
+  "purpose": "Dependências diretas distribuídas ou usadas no showroom. Cada pacote mantém suas próprias condições de uso.",
+  "packages": [
+    {
+      "package": "@codemirror/lang-css",
+      "version": "6.3.1",
+      "license": "MIT",
+      "homepage": null,
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/codemirror/lang-css.git"
+      }
+    },
+    {
+      "package": "@codemirror/lang-javascript",
+      "version": "6.2.5",
+      "license": "MIT",
+      "homepage": null,
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/codemirror/lang-javascript.git"
+      }
+    },
+    {
+      "package": "@codemirror/lang-json",
+      "version": "6.0.2",
+      "license": "MIT",
+      "homepage": null,
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/codemirror/lang-json.git"
+      }
+    },
+    {
+      "package": "@codemirror/view",
+      "version": "6.44.3",
+      "license": "MIT",
+      "homepage": null,
+      "repository": {
+        "type": "git",
+        "url": "git+https://code.haverbeke.berlin/codemirror/view.git"
+      }
+    },
+    {
+      "package": "@fontsource-variable/inter",
+      "version": "5.3.2",
+      "license": "OFL-1.1",
+      "homepage": "https://fontsource.org/fonts/inter",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/fontsource/font-files.git",
+        "directory": "fonts/variable/inter"
+      }
+    },
+    {
+      "package": "@fontsource-variable/manrope",
+      "version": "5.3.2",
+      "license": "OFL-1.1",
+      "homepage": "https://fontsource.org/fonts/manrope",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/fontsource/font-files.git",
+        "directory": "fonts/variable/manrope"
+      }
+    },
+    {
+      "package": "@radix-ui/react-accordion",
+      "version": "1.3.4",
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "directory": "packages/react/accordion"
+      }
+    },
+    {
+      "package": "@radix-ui/react-dialog",
+      "version": "1.3.4",
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "directory": "packages/react/dialog"
+      }
+    },
+    {
+      "package": "@radix-ui/react-dropdown-menu",
+      "version": "2.2.4",
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "directory": "packages/react/dropdown-menu"
+      }
+    },
+    {
+      "package": "@radix-ui/react-popover",
+      "version": "1.3.4",
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "directory": "packages/react/popover"
+      }
+    },
+    {
+      "package": "@radix-ui/react-tabs",
+      "version": "1.2.4",
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "directory": "packages/react/tabs"
+      }
+    },
+    {
+      "package": "@radix-ui/react-tooltip",
+      "version": "1.4.4",
+      "license": "MIT",
+      "homepage": "https://radix-ui.com/primitives",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/radix-ui/primitives.git",
+        "directory": "packages/react/tooltip"
+      }
+    },
+    {
+      "package": "@tiptap/react",
+      "version": "3.35.2",
+      "license": "MIT",
+      "homepage": "https://tiptap.dev",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/ueberdosis/tiptap",
+        "directory": "packages/react"
+      }
+    },
+    {
+      "package": "@tiptap/starter-kit",
+      "version": "3.35.2",
+      "license": "MIT",
+      "homepage": "https://tiptap.dev",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/ueberdosis/tiptap",
+        "directory": "packages/starter-kit"
+      }
+    },
+    {
+      "package": "@uiw/react-codemirror",
+      "version": "4.25.14",
+      "license": "MIT",
+      "homepage": "https://uiwjs.github.io/react-codemirror",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/uiwjs/react-codemirror.git"
+      }
+    },
+    {
+      "package": "@xyflow/react",
+      "version": "12.12.1",
+      "license": "MIT",
+      "homepage": "https://reactflow.dev",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/xyflow/xyflow.git",
+        "directory": "packages/react"
+      }
+    },
+    {
+      "package": "dompurify",
+      "version": "3.5.1",
+      "license": "(MPL-2.0 OR Apache-2.0)",
+      "homepage": "https://github.com/cure53/DOMPurify",
+      "repository": {
+        "type": "git",
+        "url": "git://github.com/cure53/DOMPurify.git"
+      }
+    },
+    {
+      "package": "lucide-react",
+      "version": "0.468.0",
+      "license": "ISC",
+      "homepage": "https://lucide.dev",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/lucide-icons/lucide.git",
+        "directory": "packages/lucide-react"
+      }
+    },
+    {
+      "package": "marked",
+      "version": "16.4.2",
+      "license": "MIT",
+      "homepage": "https://marked.js.org",
+      "repository": {
+        "type": "git",
+        "url": "git://github.com/markedjs/marked.git"
+      }
+    },
+    {
+      "package": "pdfjs-dist",
+      "version": "5.7.284",
+      "license": "Apache-2.0",
+      "homepage": "https://mozilla.github.io/pdf.js/",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/mozilla/pdf.js.git"
+      }
+    },
+    {
+      "package": "react",
+      "version": "19.3.1",
+      "license": "MIT",
+      "homepage": "https://react.dev/",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/react/react.git",
+        "directory": "packages/react"
+      }
+    },
+    {
+      "package": "react-dom",
+      "version": "19.3.1",
+      "license": "MIT",
+      "homepage": "https://react.dev/",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/react/react.git",
+        "directory": "packages/react-dom"
+      }
+    }
+  ]
+}

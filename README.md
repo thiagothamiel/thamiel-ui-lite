@@ -7,12 +7,12 @@ Biblioteca de interface em React e TypeScript, com temas, componentes, blocos de
 O repositório é público. Instale uma versão por HTTPS:
 
 ```sh
-npm install "git+https://github.com/thiagothamiel/thamiel-ui-lite.git#v0.1.0"
+npm install "git+https://github.com/thiagothamiel/thamiel-ui-lite.git#v0.1.1"
 ```
 
 O pacote instalado se chama `@thamiel/ui-lite`. A biblioteca compilada está no Git, pronta para importação. O consumidor deve ter React 19.2 ou superior dentro da linha 19. O lockfile do consumidor registra o commit resolvido; cada projeto escolhe quando atualizar.
 
-Veja [Integração](docs/INTEGRATION.md), [Receitas](docs/RECIPES.md) e [Lançamentos](docs/RELEASE.md).
+Veja [Integração](docs/INTEGRATION.md), [Receitas](docs/RECIPES.md) e [Histórico](CHANGELOG.md).
 
 ## Desenvolver a biblioteca
 
@@ -30,7 +30,6 @@ npm run check:registry
 npm run check:tokens
 npm run build:showcase
 npm run build:packages
-npm run check:distribution
 ```
 
 `build:packages` gera dois arquivos instaláveis em `artifacts`: `@thamiel/ui-lite` e `@thamiel/ui-lite-tokens`. Eles ainda não estão publicados no npm. O starter em `starters/vite` consome esses artefatos locais.

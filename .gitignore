@@ -1,0 +1,12 @@
+node_modules
+/dist/
+*.tgz
+*.tar.gz
+.sites-runtime
+.DS_Store
+artifacts
+!packages/ui/dist/
+!packages/tokens/dist/
+*.tsbuildinfo
+starters/*/node_modules
+starters/*/dist

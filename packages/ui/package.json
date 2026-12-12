@@ -1,0 +1,83 @@
+{
+  "name": "@thamiel/ui-lite",
+  "version": "0.1.1",
+  "description": "Componentes e composições Thamiel UI Lite.",
+  "type": "module",
+  "license": "UNLICENSED",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/types/ui/src/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/types/ui/src/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./core": {
+      "types": "./dist/types/ui/src/core.d.ts",
+      "import": "./dist/core.js"
+    },
+    "./advanced": {
+      "types": "./dist/types/ui/src/advanced.d.ts",
+      "import": "./dist/advanced.js"
+    },
+    "./marketing": {
+      "types": "./dist/types/ui/src/marketing.d.ts",
+      "import": "./dist/marketing.js"
+    },
+    "./patterns": {
+      "types": "./dist/types/ui/src/patterns.d.ts",
+      "import": "./dist/patterns.js"
+    },
+    "./templates": {
+      "types": "./dist/types/ui/src/templates.d.ts",
+      "import": "./dist/templates.js"
+    },
+    "./theme": {
+      "types": "./dist/types/ui/src/theme.d.ts",
+      "import": "./dist/theme.js"
+    },
+    "./illustrations": {
+      "types": "./dist/types/ui/src/illustrations.d.ts",
+      "import": "./dist/illustrations.js"
+    },
+    "./layouts": {
+      "types": "./dist/types/ui/src/layouts.d.ts",
+      "import": "./dist/layouts.js"
+    },
+    "./demos": {
+      "types": "./dist/types/ui/src/demos.d.ts",
+      "import": "./dist/demos.js"
+    },
+    "./styles.css": "./dist/assets/styles.css"
+  },
+  "peerDependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "dependencies": {
+    "@codemirror/lang-css": "^6.3.1",
+    "@codemirror/lang-javascript": "^6.2.4",
+    "@codemirror/lang-json": "^6.0.2",
+    "@codemirror/view": "6.44.3",
+    "@radix-ui/react-accordion": "^1.2.12",
+    "@radix-ui/react-dialog": "^1.1.15",
+    "@radix-ui/react-dropdown-menu": "^2.1.16",
+    "@radix-ui/react-popover": "^1.1.15",
+    "@radix-ui/react-tabs": "^1.1.13",
+    "@radix-ui/react-tooltip": "^1.2.8",
+    "@tiptap/react": "^3.7.2",
+    "@tiptap/starter-kit": "^3.7.2",
+    "@uiw/react-codemirror": "^4.25.2",
+    "@xyflow/react": "^12.8.6",
+    "dompurify": "^3.3.0",
+    "lucide-react": "^0.468.0",
+    "marked": "^16.4.1",
+    "pdfjs-dist": "^5.4.296"
+  }
+}

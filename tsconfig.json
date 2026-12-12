@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@thamiel/ui-lite": [
+        "packages/ui/src/index.ts"
+      ],
+      "@thamiel/ui-lite/tokens": [
+        "packages/tokens/src/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "packages",
+    "apps/showcase/src",
+    "vite.config.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "starters",
+    "tests"
+  ]
+}

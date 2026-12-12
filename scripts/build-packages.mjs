@@ -1,0 +1,28 @@
+import { build } from 'vite';
+import react from '@vitejs/plugin-react';
+import { readFile, writeFile, mkdir, copyFile, rm, cp } from 'node:fs/promises';
+import { resolve } from 'node:path';
+import { execFileSync } from 'node:child_process';
+const root=process.cwd();
+const pkg=JSON.parse(await readFile('package.json','utf8'));
+const ui=resolve(root,'packages/ui');const tokens=resolve(root,'packages/tokens');
+await rm(resolve(ui,'dist'),{recursive:true,force:true});await mkdir(resolve(ui,'dist'),{recursive:true});
+await build({configFile:false,plugins:[react()],build:{outDir:resolve(ui,'dist'),emptyOutDir:false,lib:{entry:Object.fromEntries(['index','demos','theme','core','advanced','marketing','patterns','templates','illustrations','layouts'].map(x=>[x,resolve(ui,`src/${x}.${['index','demos'].includes(x)?'ts':'tsx'}`)])),formats:['es'],fileName:(_f,entry)=>`${entry}.js`,cssFileName:'styles'},rollupOptions:{external:(id)=>!id.startsWith('.')&&!id.startsWith('/')&&!id.startsWith('\0'),output:{banner:'"use client";',chunkFileNames:'chunks/[name]-[hash].js',assetFileNames:'assets/[name]-[hash][extname]'}}}});
+await build({configFile:false,build:{outDir:resolve(tokens,'dist'),emptyOutDir:true,lib:{entry:resolve(tokens,'src/index.ts'),formats:['es'],fileName:'index'},rollupOptions:{external:[]}}});
+for (const file of ['tokens.css','themes.generated.css','palettes.json','foundation.json']) await copyFile(resolve(tokens,`src/${file}`),resolve(tokens,`dist/${file}`));
+await cp(resolve(tokens,'src/dtcg'),resolve(tokens,'dist/dtcg'),{recursive:true});
+const declarationConfig={extends:'./tsconfig.json',compilerOptions:{noEmit:false,declaration:true,emitDeclarationOnly:true,declarationMap:false,rootDir:'packages',outDir:'packages/ui/dist/types',allowImportingTsExtensions:true},include:['packages/**/*.ts','packages/**/*.tsx'],exclude:['node_modules','dist','tests']};
+await writeFile('tsconfig.declarations.json',JSON.stringify(declarationConfig,null,2)+'\n');
+execFileSync('node',['node_modules/typescript/bin/tsc','-p','tsconfig.declarations.json'],{stdio:'inherit'});
+await copyFile(resolve(ui,'dist/types/tokens/src/index.d.ts'),resolve(tokens,'dist/index.d.ts'));
+const dep=Object.fromEntries(Object.entries(pkg.dependencies).filter(([k])=>!['react','react-dom'].includes(k)&&!k.startsWith('@fontsource')));
+const entries=Object.fromEntries(['core','advanced','marketing','patterns','templates','theme','illustrations','layouts','demos'].map(name=>[`./${name}`,{types:`./dist/types/ui/src/${name}.d.ts`,import:`./dist/${name}.js`}]));
+const uiPackage={name:'@thamiel/ui-lite',version:pkg.version,description:'Componentes e composições Thamiel UI Lite.',type:'module',license:'UNLICENSED',sideEffects:['**/*.css'],main:'./dist/index.js',types:'./dist/types/ui/src/index.d.ts',files:['dist','README.md'],exports:{'.':{types:'./dist/types/ui/src/index.d.ts',import:'./dist/index.js'},...entries,'./styles.css':'./dist/assets/styles.css'},peerDependencies:{react:'^19.2.0','react-dom':'^19.2.0'},dependencies:dep};
+// The CSS name is stable even when Vite emits other worker/font assets.
+const fs=await import('node:fs/promises');const findCss=async dir=>{for(const e of await fs.readdir(dir,{withFileTypes:true})){const p=resolve(dir,e.name);if(e.isDirectory()){const found=await findCss(p);if(found)return found;}else if(e.name.endsWith('.css'))return p;}return undefined;};
+const cssPath=await findCss(resolve(ui,'dist'));if(!cssPath)throw new Error('CSS da biblioteca não foi gerado.');await mkdir(resolve(ui,'dist/assets'),{recursive:true});if(cssPath!==resolve(ui,'dist/assets/styles.css'))await copyFile(cssPath,resolve(ui,'dist/assets/styles.css'));
+await writeFile(resolve(ui,'package.json'),JSON.stringify(uiPackage,null,2)+'\n');
+await writeFile(resolve(tokens,'package.json'),JSON.stringify({name:'@thamiel/ui-lite-tokens',version:'0.1.0',description:'Tokens de cor, espaço e temas Thamiel UI Lite.',type:'module',license:'UNLICENSED',main:'./dist/index.js',types:'./dist/index.d.ts',files:['dist','README.md'],exports:{'.':{types:'./dist/index.d.ts',import:'./dist/index.js'},'./tokens.css':'./dist/tokens.css','./themes.generated.css':'./dist/themes.generated.css','./dtcg/*':'./dist/dtcg/*','./palettes.json':'./dist/palettes.json','./foundation.json':'./dist/foundation.json'}},null,2)+'\n');
+await mkdir('artifacts',{recursive:true});
+for(const dir of ['packages/tokens','packages/ui'])execFileSync('npm',['pack',dir.startsWith('.')?dir:`./${dir}`,'--pack-destination','artifacts','--ignore-scripts'],{stdio:'inherit'});
+console.log('Pacotes gerados em artifacts/.');

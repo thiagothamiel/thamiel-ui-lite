@@ -1,0 +1,20 @@
+@import "./themes.generated.css";
+
+[data-th-ui="lite"] {
+ --th-brand:var(--th-lite-brand);--th-brand-text:#17251b;--th-brand-soft:var(--th-lite-brand-soft);--th-brand-soft-text:var(--th-lite-text);--th-action:var(--th-lite-action);--th-on-action:var(--th-lite-on-action);--th-accent:var(--th-lite-accent);
+ --th-bg:var(--th-lite-bg);--th-surface:var(--th-lite-surface);--th-surface-alt:var(--th-lite-surface-alt);--th-text:var(--th-lite-text);--th-muted:var(--th-lite-muted);--th-border:var(--th-lite-border);
+ --th-success:var(--th-lite-success);--th-warning:var(--th-lite-warning);--th-danger:var(--th-lite-danger);--th-info:var(--th-lite-info);
+ --th-font:'Inter Variable',Inter,ui-sans-serif,system-ui,sans-serif;--th-font-display:'Manrope Variable',Manrope,var(--th-font);--th-font-mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+ --th-radius:14px;--th-radius-sm:8px;--th-radius-lg:24px;--th-space:16px;--th-control-height:44px;--th-row-height:60px;--th-shadow:0 8px 28px #18231a0c;--th-focus:0 0 0 3px color-mix(in srgb,var(--th-accent) 24%,transparent);
+ --th-chart-1:var(--th-action);--th-chart-2:var(--th-brand);--th-chart-3:#8a7be8;--th-chart-4:#e6b964;--th-chart-5:#6bbca3;--th-chart-6:#df8a86;
+ color:var(--th-text);font-family:var(--th-font);font-size:1rem;line-height:1.6;color-scheme:light;
+}
+[data-th-ui="lite"][data-mode="dark"]{color-scheme:dark;--th-shadow:0 8px 30px #0003;}
+[data-th-ui="lite"][data-density="compact"]{--th-control-height:36px;--th-row-height:44px;--th-space:12px;}
+.th-theme-root{min-height:100vh;background:var(--th-bg);}
+[data-th-ui="lite"] :where(button,input,textarea,select){font:inherit;}
+[data-th-ui="lite"] :where(button,a,input,textarea,select,[tabindex]):focus-visible{outline:2px solid var(--th-accent);outline-offset:3px;}
+[data-th-ui="lite"] :where(button){cursor:pointer;}
+[data-th-ui="lite"] :where(button:disabled){cursor:not-allowed;}
+[data-th-ui="lite"] ::selection{background:var(--th-brand);color:#17251b;}
+@media(prefers-reduced-motion:reduce){[data-th-ui="lite"] *,[data-th-ui="lite"] *::before,[data-th-ui="lite"] *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important;}}

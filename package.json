@@ -1,0 +1,113 @@
+{
+  "name": "@thamiel/ui-lite",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "build:packages": "node scripts/build-packages.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check:registry": "node scripts/check-registry.mjs",
+    "generate:tokens": "node scripts/generate-tokens.mjs",
+    "check:tokens": "node scripts/generate-tokens.mjs --check",
+    "build:showcase": "tsc -b && vite build"
+  },
+  "dependencies": {
+    "@codemirror/lang-css": "^6.3.1",
+    "@codemirror/lang-javascript": "^6.2.4",
+    "@codemirror/lang-json": "^6.0.2",
+    "@codemirror/view": "6.44.3",
+    "@fontsource-variable/inter": "^5.2.8",
+    "@fontsource-variable/manrope": "^5.2.8",
+    "@radix-ui/react-accordion": "^1.2.12",
+    "@radix-ui/react-dialog": "^1.1.15",
+    "@radix-ui/react-dropdown-menu": "^2.1.16",
+    "@radix-ui/react-popover": "^1.1.15",
+    "@radix-ui/react-tabs": "^1.1.13",
+    "@radix-ui/react-tooltip": "^1.2.8",
+    "@tiptap/react": "^3.7.2",
+    "@tiptap/starter-kit": "^3.7.2",
+    "@uiw/react-codemirror": "^4.25.2",
+    "@xyflow/react": "^12.8.6",
+    "dompurify": "^3.3.0",
+    "lucide-react": "^0.468.0",
+    "marked": "^16.4.1",
+    "pdfjs-dist": "^5.4.296",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^24.7.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "axe-core": "^4.10.3",
+    "jsdom": "^27.0.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.7",
+    "vitest": "^3.2.4"
+  },
+  "description": "Componentes e composições Thamiel UI Lite.",
+  "license": "UNLICENSED",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "main": "./packages/ui/dist/index.js",
+  "types": "./packages/ui/dist/types/ui/src/index.d.ts",
+  "files": [
+    "packages/ui/dist",
+    "README.md"
+  ],
+  "peerDependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./packages/ui/dist/types/ui/src/index.d.ts",
+      "import": "./packages/ui/dist/index.js"
+    },
+    "./core": {
+      "types": "./packages/ui/dist/types/ui/src/core.d.ts",
+      "import": "./packages/ui/dist/core.js"
+    },
+    "./advanced": {
+      "types": "./packages/ui/dist/types/ui/src/advanced.d.ts",
+      "import": "./packages/ui/dist/advanced.js"
+    },
+    "./marketing": {
+      "types": "./packages/ui/dist/types/ui/src/marketing.d.ts",
+      "import": "./packages/ui/dist/marketing.js"
+    },
+    "./patterns": {
+      "types": "./packages/ui/dist/types/ui/src/patterns.d.ts",
+      "import": "./packages/ui/dist/patterns.js"
+    },
+    "./templates": {
+      "types": "./packages/ui/dist/types/ui/src/templates.d.ts",
+      "import": "./packages/ui/dist/templates.js"
+    },
+    "./theme": {
+      "types": "./packages/ui/dist/types/ui/src/theme.d.ts",
+      "import": "./packages/ui/dist/theme.js"
+    },
+    "./illustrations": {
+      "types": "./packages/ui/dist/types/ui/src/illustrations.d.ts",
+      "import": "./packages/ui/dist/illustrations.js"
+    },
+    "./layouts": {
+      "types": "./packages/ui/dist/types/ui/src/layouts.d.ts",
+      "import": "./packages/ui/dist/layouts.js"
+    },
+    "./demos": {
+      "types": "./packages/ui/dist/types/ui/src/demos.d.ts",
+      "import": "./packages/ui/dist/demos.js"
+    },
+    "./styles.css": "./packages/ui/dist/assets/styles.css"
+  }
+}
